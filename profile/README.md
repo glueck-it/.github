@@ -41,6 +41,8 @@ Geleitet von **Frank Glück** ([@fglueck](https://github.com/fglueck)) — freib
 - 🌐 **[PostgreSQL Konfigurator](https://dozent.net/produkte/postgresql-konfigurator)** — *(Kostenloses Web-Tool)* Online-Rechner zur Generierung hardware-optimierter `postgresql.conf`- und `sysctl`-Parameter (RAM-Sizing, work_mem, Checkpoints, HugePages).
 - 🐘 **[pg-clusterbackup](https://github.com/glueck-it/pg-clusterbackup)** — *(Open Source, MIT)* Vollautomatisches Backup aller Datenbanken aller laufenden PostgreSQL-Instanzen/Cluster in einem Durchlauf (Linux & Windows).
 - 🛡️ **[pg-harden](https://github.com/glueck-it/pg-harden)** — *(Open Source, MIT)* Sicherheitsprüfung und Härtung für PostgreSQL 14–18 und 19rc1: 86 Regeln für `postgresql.conf`, `pg_hba.conf`, TLS, Passwörter, Rollen und Rechte, Änderungsplan mit Rückweg (PHP-Kommandozeilenwerkzeug). [pg-harden auf PGXN](https://pgxn.org/dist/pg-harden/).
+- 🔎 **[KI-Monitor](https://github.com/glueck-it/ki-monitor)** — *(Open Source, MIT)* Prozess- und Netzwerkmonitor für KI-Programme: zeigt, was Claude Code, Codex, Copilot und Ollama starten, mit CPU, Arbeitsspeicher, Netzwerkzielen und Datenbanken (Windows & Linux, eine Datei). [Produktseite](https://dozent.net/produkte/ki-monitor).
+- 📈 **[ollama-top](https://github.com/glueck-it/ollama-top)** — *(Open Source, MIT)* Terminal-Monitor für Ollama: Token-Raten, Grafikkarte und mehrere Ollama-Instanzen im Blick. [Produktseite](https://dozent.net/produkte/ollama-top).
 
 ---
 
